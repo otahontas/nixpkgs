@@ -1,9 +1,9 @@
 {
-  "version": "0.29.11",
+  "version": "0.29.17",
   "hashes": {
-    "darwin-arm64": "sha256-L2NTvnUrZ6pFgKAMmeeHA5YBPb5MSXXlKcs+KGsqYaU=",
-    "darwin-x64": "sha256-p+xz2c0kLoAMyCmhazd2KIklWWyKyXYwZPToEtDnFhw=",
-    "linux-arm64": "sha256-kCA+lFXBDEMrPilQKOeNDgTQ70pAIxgSK0Xn04lPLig=",
-    "linux-x64": "sha256-TkLC4fc84SLtA0tud0Gw/UJ1rdAhIBe1ZXitjn8jCS4="
+    "darwin-arm64": "sha256-7uQEAGNuIylPQesSxdzn/5+hUA7R1mj0wEaDBFjijjI=",
+    "darwin-x64": "sha256-M5VNdRk4xG4xj/EaoEeHm4/+y1qHQhu5v7/bkRc8I2c=",
+    "linux-arm64": "sha256-fFoQY5fDExKYf4UjQmW3l19X0Z58SGM/rrkOJ1WVKX4=",
+    "linux-x64": "sha256-ioJfytqitjMM1nuEGmun836zvRxMG1ePrxbKKLET1rs="
   }
 }
