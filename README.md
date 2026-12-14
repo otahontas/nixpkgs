@@ -5,7 +5,6 @@ Personal collection of tools packaged for Nix, primarily used through devenv and
 ## Packages
 
 - `absurdctl`
-- `auth0-deploy-cli`
 - `config-file-validator`
 - `effect-tsgo`
 - `impeccable`
@@ -13,5 +12,4 @@ Personal collection of tools packaged for Nix, primarily used through devenv and
 - `lat-md`
 - `lat-md-pi-devenv`
 - `neon`
-- `plannotator`
 - `resend-cli`
